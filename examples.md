@@ -5,3 +5,4 @@
 * [Instagrams of Arguello](https://stamperlocalphotos.herokuapp.com/)
 * [Gowanus, Brooklyn](http://gowanus.herokuapp.com/)
 * [Bandon Dunes](http://bandon.herokuapp.com/)
+* [Grace Cafe in Fitzroy](https://fitzroygram.herokuapp.com/)
