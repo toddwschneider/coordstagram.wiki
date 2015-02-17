@@ -1,2 +1,7 @@
 * [Commemoration in Memory of the Victims of the #cphshooting](https://cphmemorial.herokuapp.com)
 * [Instagrams from Krystalgade #cphshooting](https://instakrystalgade.herokuapp.com)
+* [Kew Gardens Instagrams](https://instagrams-kew-gardens.herokuapp.com/)
+* [Five Points Spy](http://fivepointsspy.herokuapp.com/)
+* [Instagrams of Arguello](https://stamperlocalphotos.herokuapp.com/)
+* [Gowanus, Brooklyn](http://gowanus.herokuapp.com/)
+* [Bandon Dunes](http://bandon.herokuapp.com/)
